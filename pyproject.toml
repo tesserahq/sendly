@@ -28,7 +28,7 @@ sqlalchemy = "^2.1.9"
 asyncpg = "^0.32.0"
 gunicorn = "27.0.1"
 alembic = "^1.20.1"
-faker = "40.54.0"
+faker = "40.63.0"
 pydantic = {extras = ["email"], version = "^2.14.4"}
 black = "^26.10.1"
 ruff = "0.17.6"
