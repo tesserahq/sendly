@@ -26,7 +26,6 @@ fastapi = "^0.141.1"
 python-dotenv = "^1.0.0"
 sqlalchemy = "^2.1.9"
 asyncpg = "^0.32.0"
-gunicorn = "27.0.1"
 alembic = "^1.20.1"
 faker = "40.69.0"
 pydantic = {extras = ["email"], version = "^2.14.4"}
