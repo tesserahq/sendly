@@ -1755,14 +1755,14 @@ testing = ["coverage", "pytest", "pytest-benchmark"]
 
 [[package]]
 name = "postmarker"
-version = "3.0"
+version = "4.0.2"
 description = "Python client library for Postmark API"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "postmarker-3.0-py3-none-any.whl", hash = "sha256:29963a0920e6f63030ab06d2781e84db2622500cbcb42b50e780b3d188196ccf"},
-    {file = "postmarker-3.0.tar.gz", hash = "sha256:8dc9c5a752df2c38e44e00dca5f4566015f46a57b74ee70ceaeb61ea20906c97"},
+    {file = "postmarker-4.0.2-py3-none-any.whl", hash = "sha256:fed513a8d50db59964936dd331bceb777c3bcc1dd039bf8fa0f5752d4144d951"},
+    {file = "postmarker-4.0.2.tar.gz", hash = "sha256:67ab9963d3c7ab0be027892d483a32387d7bc301d503fd910f286a037215bf58"},
 ]
 
 [package.dependencies]
@@ -3323,4 +3323,4 @@ dev = ["pytest", "setuptools"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.15"
-content-hash = "1f046cad8363f42ddf2675dcf7393cae529057c100f919f2d44bb069ba3a5d0b"
+content-hash = "8a0ffd0c1e316e7feb112ac41a49a7469ecdf352d66caa94907cd0f61c6ec89a"
