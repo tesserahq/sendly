@@ -767,14 +767,14 @@ idna = ">=2.0.0"
 
 [[package]]
 name = "faker"
-version = "40.82.0"
+version = "40.83.0"
 description = "Faker is a Python package that generates fake data for you."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "faker-40.82.0-py3-none-any.whl", hash = "sha256:2b3e59605856a7fde11ef152adb0884313fa11b65dda46c59d925fb70e29c7f3"},
-    {file = "faker-40.82.0.tar.gz", hash = "sha256:453cafc74d5113b986ff66cc4023d99f9d75b73e731a40ee778e688f51771bea"},
+    {file = "faker-40.83.0-py3-none-any.whl", hash = "sha256:0e801b48607cb527c5b8758fb69f07fd5e627ac022e86882fbfb97e7db4273dc"},
+    {file = "faker-40.83.0.tar.gz", hash = "sha256:f3eccb1df45a24323b374a7a4c9a3bf2ed3cac6d22b82651a6e0f312cf662c73"},
 ]
 
 [package.dependencies]
@@ -3323,4 +3323,4 @@ dev = ["pytest", "setuptools"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<3.15"
-content-hash = "1f046cad8363f42ddf2675dcf7393cae529057c100f919f2d44bb069ba3a5d0b"
+content-hash = "4acf287a1a4bfa0e87381015ea7169ccb316508d9e7f74df33edc55a7c2bffef"
